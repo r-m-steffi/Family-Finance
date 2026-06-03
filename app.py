@@ -4,7 +4,7 @@ import streamlit as st
 import pandas as pd
 
 import parser
-from config import BANK_CONFIG
+from bank_config import BANK_CONFIG
 
 MONTH_LIST =  ['January','February','March','April','May','June',
                    'July','August','September','October','November','December']

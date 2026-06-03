@@ -3,13 +3,10 @@ import pandas as pd
 import os
 import gspread
 from oauth2client.service_account import ServiceAccountCredentials
+from secret_config import SPREADSHEET_ID
 
-
-from config import BANK_CONFIG
+from bank_config import BANK_CONFIG
 SCOPES = ["https://www.googleapis.com/auth/spreadsheets", "https://www.googleapis.com/auth/drive"]
-SHARED_USERS = ['steffimic16@gmail.com','rohanfrancis2k@gmail.com']
-PRIMARY_OWNER = 'steffimic16@gmail.com'
-SPREADSHEET_ID = "1etjSj8NIGbwb_h_tNLpHA3IPAjc3TMiEyFV871JJg8g"
 
 class StatementParser:
     def __init__(self, config_name):

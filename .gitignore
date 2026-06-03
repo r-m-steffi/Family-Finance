@@ -9,3 +9,5 @@ creds-google-json.json
 __pycache__/
 env/
 .DS_Store
+config.py
+secret_config.py
